@@ -1,0 +1,9 @@
+path,status,reason
+analysis/manuscript/panel_alignment_fixed.R,HOLD_FOR_THIRD_PARTY_PERMISSION,Nature-derived helper provenance unresolved
+metadata/DII_27_reference.csv,HOLD_FOR_THIRD_PARTY_PERMISSION,Pinned upstream reference-data terms need confirmation
+metadata/KDIGO_RISK_MATRIX.csv,HOLD_FOR_THIRD_PARTY_PERMISSION,Reference translation provenance/terms
+FII/NOVA provider data or restricted derivatives,EXCLUDE_RESTRICTED_MATERIAL,Not present in source ZIP; no redistribution rights
+external_dependencies/nature_figure_scripts,HOLD_FOR_THIRD_PARTY_PERMISSION,Absent from source ZIP; install only authorised helpers
+metadata/medication_classification.csv,HOLD_FOR_THIRD_PARTY_PERMISSION,Derived from NHANES 1988 RXQ_DRUG.xpt; source attribution and redistribution terms not yet confirmed
+analysis/publication_additions/04_supplementary_figure_s1_targeted_rcs.py,WITHHELD_PYMUPDF_CLEARANCE,Author decision for 56-script public subset; unchanged in private v1.2.3 master; not replaced
+analysis/publication_additions/05_supplementary_figure_s2_weighted_outcome_curves.py,WITHHELD_PYMUPDF_CLEARANCE,Author decision for 56-script public subset; unchanged in private v1.2.3 master; not replaced

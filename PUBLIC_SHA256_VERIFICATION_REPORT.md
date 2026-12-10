@@ -1,0 +1,9 @@
+# Public subset SHA256 verification
+
+56 of 56 included source scripts match their versions in Candidate_Public_Release_v1.2.3.zip byte-for-byte, and match the supplied original/candidate inventory hashes. See PUBLIC_SHA256_VERIFICATION.csv for every script. The private master ZIP SHA256 is b0e7d16a6f5125deeeebc7150746fe1a40beaebe019883fec031d892fad3d400.
+
+Exactly the two files in WITHHELD_WORKFLOWS.md are absent from the original 58-script set. Both still exist unchanged inside the unmodified private ZIP. No original statistical script was edited and no analysis was executed.
+
+FILE_HASHES.csv is the current package manifest; it covers every payload file except itself to avoid circular hashing. Its integrity is additionally anchored by the delivered ZIP checksum. All distributed files are UTF-8 text/source/documentation or metadata; no participant dataset, model object, analysis-result bundle or manuscript is distributed. Static scans detected no local personal absolute paths, credential signatures or telephone numbers. Author names, order and affiliations are carried forward from the supplied materials. Corresponding-author email addresses are intentionally omitted from this public release candidate. Three ORCID identifiers are transcribed from the current manuscript title page; no ORCID is added for Hui Guo because none is listed there. The identifiers have not been independently verified against the ORCID registry. No author email addresses are included in this public release candidate.
+
+This is a packaging/integrity verification, not a fresh validation of statistical results, external-data permissions, a complete dependency lock or independent end-to-end reproduction. End-to-end reproduction remains NOT_RUN; PyMuPDF clearance remains unresolved. Nothing has been uploaded or published.

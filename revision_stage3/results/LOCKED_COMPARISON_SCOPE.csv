@@ -1,0 +1,5 @@
+comparison_id,outcome,analysis,metric,first,second,first_label,second_label,point_first,point_second,selection
+C1,all_death,association,beta,PHDI,hPDI,PHDI,hPDI,-0.0811716209202536,-0.0732012294876936,First and second in submitted full-sample primary point-estimate order; no interval-based selection
+C2,cvd_death,association,beta,FII,DI-GM,FII,DI-GM,-0.15493524977441,-0.109003477555273,First and second in submitted full-sample primary point-estimate order; no interval-based selection
+C3,all_death,prediction,delta_C_index,mAHEI2010,uPDI,modified AHEI-2010,uPDI,0.0035086509783715,0.00297817170225234,First and second in submitted full-sample primary point-estimate order; no interval-based selection
+C4,cvd_death,prediction,delta_C_index,NOVA-UPF,CDAI,NOVA-UPF,CDAI,0.00319660285183476,0.0013099348908655,First and second in submitted full-sample primary point-estimate order; no interval-based selection

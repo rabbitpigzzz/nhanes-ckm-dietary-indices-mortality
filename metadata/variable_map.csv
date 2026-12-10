@@ -1,0 +1,141 @@
+cycle,target,candidate_dataset,candidate_raw_variable,unit_or_rule,source_url,verified,allowed_use
+2005,age,DEMO_D,RIDAGEYR,years,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/DEMO_D.htm,FALSE,main_and_allcause_extension
+2005,sex,DEMO_D,RIAGENDR,factor,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/DEMO_D.htm,FALSE,main_and_allcause_extension
+2005,race,DEMO_D,RIDRETH1,harmonized 5-category factor; finer Asian group unavailable in earliest cycles,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/DEMO_D.htm,FALSE,main_and_allcause_extension
+2005,education,DEMO_D,DMDEDUC2,factor; 7/9 missing requires codebook,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/DEMO_D.htm,FALSE,main_and_allcause_extension
+2005,pir,DEMO_D,INDFMPIR,ratio,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/DEMO_D.htm,FALSE,main_and_allcause_extension
+2005,weight_day1,DR1TOT_D,WTDRD1,primary WTDRD1/5; allcause extension WTDRD1/7,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/DR1TOT_D.htm,FALSE,main_and_allcause_extension
+2005,diet_quality,DR1TOT_D,DR1DRSTZ,reliability flag,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/DR1TOT_D.htm,FALSE,main_and_allcause_extension
+2005,energy,DR1TOT_D,DR1TKCAL,kcal/day,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/DR1TOT_D.htm,FALSE,main_and_allcause_extension
+2005,hba1c,GHB_D,LBXGH,percent,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/GHB_D.htm,FALSE,main_and_allcause_extension
+2005,creatinine,BIOPRO_D,LBXSCR,mg/dL; assay calibration audit,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/BIOPRO_D.htm,FALSE,main_and_allcause_extension
+2005,total_cholesterol,TCHOL_D,LBXTC,mg/dL,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/TCHOL_D.htm,FALSE,main_and_allcause_extension
+2005,hdl,HDL_D,LBDHDD,mg/dL,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/HDL_D.htm,FALSE,main_and_allcause_extension
+2005,uacr,ALB_CR_D,URXUMA / URXUCR,unit conversion must be verified,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/ALB_CR_D.htm,FALSE,main_and_allcause_extension
+2005,sbp,BPX_D,BPXSY1 BPXSY2 BPXSY3 BPXSY4,document measurement averaging,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/BPX_D.htm,FALSE,main_and_allcause_extension
+2005,smoking,SMQ_D,SMQ020 SMQ040,never/former/current,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/SMQ_D.htm,FALSE,main_and_allcause_extension
+2005,alcohol,ALQ_D,PENDING_CYCLE_SPECIFIC,g/day or drinking category after harmonization,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/ALQ_D.htm,FALSE,main_and_allcause_extension
+2005,physical_activity,PAQ_D,PENDING_CYCLE_SPECIFIC,2005-06 questionnaire differs from 2007 onward,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/PAQ_D.htm,FALSE,main_and_allcause_extension
+2005,medications,RXQ_RX_D,PENDING_DRUG_CLASS_MAP,self-report and drug class mapping,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/RXQ_RX_D.htm,FALSE,main_and_allcause_extension
+2005,diabetes,DIQ_D,DIQ010 DIQ050 DIQ070,self-report/medication plus HbA1c definition,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/DIQ_D.htm,FALSE,main_and_allcause_extension
+2005,clinical_cvd,MCQ_D,MCQ160B MCQ160C MCQ160D MCQ160E MCQ160F,document HF/CHD/angina/MI/stroke definition and limits,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2005/DataFiles/MCQ_D.htm,FALSE,main_and_allcause_extension
+2007,age,DEMO_E,RIDAGEYR,years,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DEMO_E.htm,FALSE,main_and_allcause_extension
+2007,sex,DEMO_E,RIAGENDR,factor,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DEMO_E.htm,FALSE,main_and_allcause_extension
+2007,race,DEMO_E,RIDRETH1,harmonized 5-category factor; finer Asian group unavailable in earliest cycles,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DEMO_E.htm,FALSE,main_and_allcause_extension
+2007,education,DEMO_E,DMDEDUC2,factor; 7/9 missing requires codebook,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DEMO_E.htm,FALSE,main_and_allcause_extension
+2007,pir,DEMO_E,INDFMPIR,ratio,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DEMO_E.htm,FALSE,main_and_allcause_extension
+2007,weight_day1,DR1TOT_E,WTDRD1,primary WTDRD1/5; allcause extension WTDRD1/7,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DR1TOT_E.htm,FALSE,main_and_allcause_extension
+2007,diet_quality,DR1TOT_E,DR1DRSTZ,reliability flag,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DR1TOT_E.htm,FALSE,main_and_allcause_extension
+2007,energy,DR1TOT_E,DR1TKCAL,kcal/day,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DR1TOT_E.htm,FALSE,main_and_allcause_extension
+2007,hba1c,GHB_E,LBXGH,percent,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/GHB_E.htm,FALSE,main_and_allcause_extension
+2007,creatinine,BIOPRO_E,LBXSCR,mg/dL; assay calibration audit,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/BIOPRO_E.htm,FALSE,main_and_allcause_extension
+2007,total_cholesterol,TCHOL_E,LBXTC,mg/dL,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/TCHOL_E.htm,FALSE,main_and_allcause_extension
+2007,hdl,HDL_E,LBDHDD,mg/dL,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/HDL_E.htm,FALSE,main_and_allcause_extension
+2007,uacr,ALB_CR_E,URXUMA / URXUCR,unit conversion must be verified,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/ALB_CR_E.htm,FALSE,main_and_allcause_extension
+2007,sbp,BPX_E,BPXSY1 BPXSY2 BPXSY3 BPXSY4,document measurement averaging,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/BPX_E.htm,FALSE,main_and_allcause_extension
+2007,smoking,SMQ_E,SMQ020 SMQ040,never/former/current,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/SMQ_E.htm,FALSE,main_and_allcause_extension
+2007,alcohol,ALQ_E,PENDING_CYCLE_SPECIFIC,g/day or drinking category after harmonization,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/ALQ_E.htm,FALSE,main_and_allcause_extension
+2007,physical_activity,PAQ_E,PENDING_CYCLE_SPECIFIC,2005-06 questionnaire differs from 2007 onward,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/PAQ_E.htm,FALSE,main_and_allcause_extension
+2007,medications,RXQ_RX_E,PENDING_DRUG_CLASS_MAP,self-report and drug class mapping,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/RXQ_RX_E.htm,FALSE,main_and_allcause_extension
+2007,diabetes,DIQ_E,DIQ010 DIQ050 DIQ070,self-report/medication plus HbA1c definition,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/DIQ_E.htm,FALSE,main_and_allcause_extension
+2007,clinical_cvd,MCQ_E,MCQ160B MCQ160C MCQ160D MCQ160E MCQ160F,document HF/CHD/angina/MI/stroke definition and limits,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2007/DataFiles/MCQ_E.htm,FALSE,main_and_allcause_extension
+2009,age,DEMO_F,RIDAGEYR,years,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DEMO_F.htm,FALSE,main_and_allcause_extension
+2009,sex,DEMO_F,RIAGENDR,factor,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DEMO_F.htm,FALSE,main_and_allcause_extension
+2009,race,DEMO_F,RIDRETH1,harmonized 5-category factor; finer Asian group unavailable in earliest cycles,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DEMO_F.htm,FALSE,main_and_allcause_extension
+2009,education,DEMO_F,DMDEDUC2,factor; 7/9 missing requires codebook,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DEMO_F.htm,FALSE,main_and_allcause_extension
+2009,pir,DEMO_F,INDFMPIR,ratio,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DEMO_F.htm,FALSE,main_and_allcause_extension
+2009,weight_day1,DR1TOT_F,WTDRD1,primary WTDRD1/5; allcause extension WTDRD1/7,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DR1TOT_F.htm,FALSE,main_and_allcause_extension
+2009,diet_quality,DR1TOT_F,DR1DRSTZ,reliability flag,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DR1TOT_F.htm,FALSE,main_and_allcause_extension
+2009,energy,DR1TOT_F,DR1TKCAL,kcal/day,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DR1TOT_F.htm,FALSE,main_and_allcause_extension
+2009,hba1c,GHB_F,LBXGH,percent,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/GHB_F.htm,FALSE,main_and_allcause_extension
+2009,creatinine,BIOPRO_F,LBXSCR,mg/dL; assay calibration audit,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/BIOPRO_F.htm,FALSE,main_and_allcause_extension
+2009,total_cholesterol,TCHOL_F,LBXTC,mg/dL,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/TCHOL_F.htm,FALSE,main_and_allcause_extension
+2009,hdl,HDL_F,LBDHDD,mg/dL,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/HDL_F.htm,FALSE,main_and_allcause_extension
+2009,uacr,ALB_CR_F,URXUMA / URXUCR,unit conversion must be verified,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/ALB_CR_F.htm,FALSE,main_and_allcause_extension
+2009,sbp,BPX_F,BPXSY1 BPXSY2 BPXSY3 BPXSY4,document measurement averaging,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/BPX_F.htm,FALSE,main_and_allcause_extension
+2009,smoking,SMQ_F,SMQ020 SMQ040,never/former/current,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/SMQ_F.htm,FALSE,main_and_allcause_extension
+2009,alcohol,ALQ_F,PENDING_CYCLE_SPECIFIC,g/day or drinking category after harmonization,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/ALQ_F.htm,FALSE,main_and_allcause_extension
+2009,physical_activity,PAQ_F,PENDING_CYCLE_SPECIFIC,2005-06 questionnaire differs from 2007 onward,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/PAQ_F.htm,FALSE,main_and_allcause_extension
+2009,medications,RXQ_RX_F,PENDING_DRUG_CLASS_MAP,self-report and drug class mapping,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/RXQ_RX_F.htm,FALSE,main_and_allcause_extension
+2009,diabetes,DIQ_F,DIQ010 DIQ050 DIQ070,self-report/medication plus HbA1c definition,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DIQ_F.htm,FALSE,main_and_allcause_extension
+2009,clinical_cvd,MCQ_F,MCQ160B MCQ160C MCQ160D MCQ160E MCQ160F,document HF/CHD/angina/MI/stroke definition and limits,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/MCQ_F.htm,FALSE,main_and_allcause_extension
+2011,age,DEMO_G,RIDAGEYR,years,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DEMO_G.htm,FALSE,main_and_allcause_extension
+2011,sex,DEMO_G,RIAGENDR,factor,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DEMO_G.htm,FALSE,main_and_allcause_extension
+2011,race,DEMO_G,RIDRETH1,harmonized 5-category factor; finer Asian group unavailable in earliest cycles,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DEMO_G.htm,FALSE,main_and_allcause_extension
+2011,education,DEMO_G,DMDEDUC2,factor; 7/9 missing requires codebook,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DEMO_G.htm,FALSE,main_and_allcause_extension
+2011,pir,DEMO_G,INDFMPIR,ratio,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DEMO_G.htm,FALSE,main_and_allcause_extension
+2011,weight_day1,DR1TOT_G,WTDRD1,primary WTDRD1/5; allcause extension WTDRD1/7,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DR1TOT_G.htm,FALSE,main_and_allcause_extension
+2011,diet_quality,DR1TOT_G,DR1DRSTZ,reliability flag,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DR1TOT_G.htm,FALSE,main_and_allcause_extension
+2011,energy,DR1TOT_G,DR1TKCAL,kcal/day,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DR1TOT_G.htm,FALSE,main_and_allcause_extension
+2011,hba1c,GHB_G,LBXGH,percent,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/GHB_G.htm,FALSE,main_and_allcause_extension
+2011,creatinine,BIOPRO_G,LBXSCR,mg/dL; assay calibration audit,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/BIOPRO_G.htm,FALSE,main_and_allcause_extension
+2011,total_cholesterol,TCHOL_G,LBXTC,mg/dL,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/TCHOL_G.htm,FALSE,main_and_allcause_extension
+2011,hdl,HDL_G,LBDHDD,mg/dL,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/HDL_G.htm,FALSE,main_and_allcause_extension
+2011,uacr,ALB_CR_G,URXUMA / URXUCR,unit conversion must be verified,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/ALB_CR_G.htm,FALSE,main_and_allcause_extension
+2011,sbp,BPX_G,BPXSY1 BPXSY2 BPXSY3 BPXSY4,document measurement averaging,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/BPX_G.htm,FALSE,main_and_allcause_extension
+2011,smoking,SMQ_G,SMQ020 SMQ040,never/former/current,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/SMQ_G.htm,FALSE,main_and_allcause_extension
+2011,alcohol,ALQ_G,PENDING_CYCLE_SPECIFIC,g/day or drinking category after harmonization,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/ALQ_G.htm,FALSE,main_and_allcause_extension
+2011,physical_activity,PAQ_G,PENDING_CYCLE_SPECIFIC,2005-06 questionnaire differs from 2007 onward,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/PAQ_G.htm,FALSE,main_and_allcause_extension
+2011,medications,RXQ_RX_G,PENDING_DRUG_CLASS_MAP,self-report and drug class mapping,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/RXQ_RX_G.htm,FALSE,main_and_allcause_extension
+2011,diabetes,DIQ_G,DIQ010 DIQ050 DIQ070,self-report/medication plus HbA1c definition,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DIQ_G.htm,FALSE,main_and_allcause_extension
+2011,clinical_cvd,MCQ_G,MCQ160B MCQ160C MCQ160D MCQ160E MCQ160F,document HF/CHD/angina/MI/stroke definition and limits,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/MCQ_G.htm,FALSE,main_and_allcause_extension
+2013,age,DEMO_H,RIDAGEYR,years,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.htm,FALSE,main_and_allcause_extension
+2013,sex,DEMO_H,RIAGENDR,factor,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.htm,FALSE,main_and_allcause_extension
+2013,race,DEMO_H,RIDRETH1,harmonized 5-category factor; finer Asian group unavailable in earliest cycles,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.htm,FALSE,main_and_allcause_extension
+2013,education,DEMO_H,DMDEDUC2,factor; 7/9 missing requires codebook,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.htm,FALSE,main_and_allcause_extension
+2013,pir,DEMO_H,INDFMPIR,ratio,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.htm,FALSE,main_and_allcause_extension
+2013,weight_day1,DR1TOT_H,WTDRD1,primary WTDRD1/5; allcause extension WTDRD1/7,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DR1TOT_H.htm,FALSE,main_and_allcause_extension
+2013,diet_quality,DR1TOT_H,DR1DRSTZ,reliability flag,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DR1TOT_H.htm,FALSE,main_and_allcause_extension
+2013,energy,DR1TOT_H,DR1TKCAL,kcal/day,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DR1TOT_H.htm,FALSE,main_and_allcause_extension
+2013,hba1c,GHB_H,LBXGH,percent,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/GHB_H.htm,FALSE,main_and_allcause_extension
+2013,creatinine,BIOPRO_H,LBXSCR,mg/dL; assay calibration audit,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BIOPRO_H.htm,FALSE,main_and_allcause_extension
+2013,total_cholesterol,TCHOL_H,LBXTC,mg/dL,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/TCHOL_H.htm,FALSE,main_and_allcause_extension
+2013,hdl,HDL_H,LBDHDD,mg/dL,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/HDL_H.htm,FALSE,main_and_allcause_extension
+2013,uacr,ALB_CR_H,URXUMA / URXUCR,unit conversion must be verified,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/ALB_CR_H.htm,FALSE,main_and_allcause_extension
+2013,sbp,BPX_H,BPXSY1 BPXSY2 BPXSY3 BPXSY4,document measurement averaging,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BPX_H.htm,FALSE,main_and_allcause_extension
+2013,smoking,SMQ_H,SMQ020 SMQ040,never/former/current,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/SMQ_H.htm,FALSE,main_and_allcause_extension
+2013,alcohol,ALQ_H,PENDING_CYCLE_SPECIFIC,g/day or drinking category after harmonization,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/ALQ_H.htm,FALSE,main_and_allcause_extension
+2013,physical_activity,PAQ_H,PENDING_CYCLE_SPECIFIC,2005-06 questionnaire differs from 2007 onward,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/PAQ_H.htm,FALSE,main_and_allcause_extension
+2013,medications,RXQ_RX_H,PENDING_DRUG_CLASS_MAP,self-report and drug class mapping,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/RXQ_RX_H.htm,FALSE,main_and_allcause_extension
+2013,diabetes,DIQ_H,DIQ010 DIQ050 DIQ070,self-report/medication plus HbA1c definition,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DIQ_H.htm,FALSE,main_and_allcause_extension
+2013,clinical_cvd,MCQ_H,MCQ160B MCQ160C MCQ160D MCQ160E MCQ160F,document HF/CHD/angina/MI/stroke definition and limits,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/MCQ_H.htm,FALSE,main_and_allcause_extension
+2015,age,DEMO_I,RIDAGEYR,years,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.htm,FALSE,allcause_extension_only
+2015,sex,DEMO_I,RIAGENDR,factor,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.htm,FALSE,allcause_extension_only
+2015,race,DEMO_I,RIDRETH1,harmonized 5-category factor; finer Asian group unavailable in earliest cycles,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.htm,FALSE,allcause_extension_only
+2015,education,DEMO_I,DMDEDUC2,factor; 7/9 missing requires codebook,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.htm,FALSE,allcause_extension_only
+2015,pir,DEMO_I,INDFMPIR,ratio,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.htm,FALSE,allcause_extension_only
+2015,weight_day1,DR1TOT_I,WTDRD1,primary WTDRD1/5; allcause extension WTDRD1/7,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DR1TOT_I.htm,FALSE,allcause_extension_only
+2015,diet_quality,DR1TOT_I,DR1DRSTZ,reliability flag,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DR1TOT_I.htm,FALSE,allcause_extension_only
+2015,energy,DR1TOT_I,DR1TKCAL,kcal/day,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DR1TOT_I.htm,FALSE,allcause_extension_only
+2015,hba1c,GHB_I,LBXGH,percent,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/GHB_I.htm,FALSE,allcause_extension_only
+2015,creatinine,BIOPRO_I,LBXSCR,mg/dL; assay calibration audit,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/BIOPRO_I.htm,FALSE,allcause_extension_only
+2015,total_cholesterol,TCHOL_I,LBXTC,mg/dL,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/TCHOL_I.htm,FALSE,allcause_extension_only
+2015,hdl,HDL_I,LBDHDD,mg/dL,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/HDL_I.htm,FALSE,allcause_extension_only
+2015,uacr,ALB_CR_I,URXUMA / URXUCR,unit conversion must be verified,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/ALB_CR_I.htm,FALSE,allcause_extension_only
+2015,sbp,BPX_I,BPXSY1 BPXSY2 BPXSY3 BPXSY4,document measurement averaging,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/BPX_I.htm,FALSE,allcause_extension_only
+2015,smoking,SMQ_I,SMQ020 SMQ040,never/former/current,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/SMQ_I.htm,FALSE,allcause_extension_only
+2015,alcohol,ALQ_I,PENDING_CYCLE_SPECIFIC,g/day or drinking category after harmonization,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/ALQ_I.htm,FALSE,allcause_extension_only
+2015,physical_activity,PAQ_I,PENDING_CYCLE_SPECIFIC,2005-06 questionnaire differs from 2007 onward,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.htm,FALSE,allcause_extension_only
+2015,medications,RXQ_RX_I,PENDING_DRUG_CLASS_MAP,self-report and drug class mapping,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/RXQ_RX_I.htm,FALSE,allcause_extension_only
+2015,diabetes,DIQ_I,DIQ010 DIQ050 DIQ070,self-report/medication plus HbA1c definition,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DIQ_I.htm,FALSE,allcause_extension_only
+2015,clinical_cvd,MCQ_I,MCQ160B MCQ160C MCQ160D MCQ160E MCQ160F,document HF/CHD/angina/MI/stroke definition and limits,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.htm,FALSE,allcause_extension_only
+2017,age,DEMO_J,RIDAGEYR,years,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm,FALSE,allcause_extension_only
+2017,sex,DEMO_J,RIAGENDR,factor,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm,FALSE,allcause_extension_only
+2017,race,DEMO_J,RIDRETH1,harmonized 5-category factor; finer Asian group unavailable in earliest cycles,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm,FALSE,allcause_extension_only
+2017,education,DEMO_J,DMDEDUC2,factor; 7/9 missing requires codebook,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm,FALSE,allcause_extension_only
+2017,pir,DEMO_J,INDFMPIR,ratio,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.htm,FALSE,allcause_extension_only
+2017,weight_day1,DR1TOT_J,WTDRD1,primary WTDRD1/5; allcause extension WTDRD1/7,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DR1TOT_J.htm,FALSE,allcause_extension_only
+2017,diet_quality,DR1TOT_J,DR1DRSTZ,reliability flag,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DR1TOT_J.htm,FALSE,allcause_extension_only
+2017,energy,DR1TOT_J,DR1TKCAL,kcal/day,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DR1TOT_J.htm,FALSE,allcause_extension_only
+2017,hba1c,GHB_J,LBXGH,percent,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/GHB_J.htm,FALSE,allcause_extension_only
+2017,creatinine,BIOPRO_J,LBXSCR,mg/dL; assay calibration audit,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BIOPRO_J.htm,FALSE,allcause_extension_only
+2017,total_cholesterol,TCHOL_J,LBXTC,mg/dL,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/TCHOL_J.htm,FALSE,allcause_extension_only
+2017,hdl,HDL_J,LBDHDD,mg/dL,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/HDL_J.htm,FALSE,allcause_extension_only
+2017,uacr,ALB_CR_J,URXUMA / URXUCR,unit conversion must be verified,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/ALB_CR_J.htm,FALSE,allcause_extension_only
+2017,sbp,BPX_J,BPXSY1 BPXSY2 BPXSY3 BPXSY4,document measurement averaging,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.htm,FALSE,allcause_extension_only
+2017,smoking,SMQ_J,SMQ020 SMQ040,never/former/current,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.htm,FALSE,allcause_extension_only
+2017,alcohol,ALQ_J,PENDING_CYCLE_SPECIFIC,g/day or drinking category after harmonization,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/ALQ_J.htm,FALSE,allcause_extension_only
+2017,physical_activity,PAQ_J,PENDING_CYCLE_SPECIFIC,2005-06 questionnaire differs from 2007 onward,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/PAQ_J.htm,FALSE,allcause_extension_only
+2017,medications,RXQ_RX_J,PENDING_DRUG_CLASS_MAP,self-report and drug class mapping,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/RXQ_RX_J.htm,FALSE,allcause_extension_only
+2017,diabetes,DIQ_J,DIQ010 DIQ050 DIQ070,self-report/medication plus HbA1c definition,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DIQ_J.htm,FALSE,allcause_extension_only
+2017,clinical_cvd,MCQ_J,MCQ160B MCQ160C MCQ160D MCQ160E MCQ160F,document HF/CHD/angina/MI/stroke definition and limits,https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/MCQ_J.htm,FALSE,allcause_extension_only

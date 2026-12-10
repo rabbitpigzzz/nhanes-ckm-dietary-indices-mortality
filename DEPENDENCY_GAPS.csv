@@ -1,0 +1,9 @@
+script,dependency,status
+corrections/full14_prediction_resampling_20261022/submission_update/scripts/update_main_figure_2.R,analysis/manuscript/panel_alignment_fixed.R,MISSING_OR_HELD
+corrections/full14_prediction_resampling_20261022/submission_update/scripts/update_supplementary_figure_04.R,analysis/manuscript/panel_alignment_fixed.R,MISSING_OR_HELD
+analysis/publication_additions/03_main_figure_1_participant_flow.py,"SKILL = Path(""external_dependencies/nature_figure_scripts"")",EXTERNAL_PERMISSION_PENDING
+analysis/publication_additions/03_main_figure_1_participant_flow.py,from audit_panel_alignment import require_matplotlib_panel_alignment,EXTERNAL_PERMISSION_PENDING
+corrections/full14_prediction_resampling_20261022/submission_update/scripts/update_main_figure_2.R,"audit_script = Sys.getenv(""AUTHOR_EXTERNAL_0C4681D33A""),",EXTERNAL_PERMISSION_PENDING
+corrections/full14_prediction_resampling_20261022/submission_update/scripts/update_main_figure_3.py,"SKILL_SCRIPTS = Path(""external_dependencies/nature_figure_scripts"")",EXTERNAL_PERMISSION_PENDING
+corrections/full14_prediction_resampling_20261022/submission_update/scripts/update_main_figure_3.py,from audit_panel_alignment import require_matplotlib_panel_alignment  # noqa: E402,EXTERNAL_PERMISSION_PENDING
+corrections/full14_prediction_resampling_20261022/submission_update/scripts/update_supplementary_figure_04.R,"audit_script = Sys.getenv(""AUTHOR_EXTERNAL_0C4681D33A""),",EXTERNAL_PERMISSION_PENDING

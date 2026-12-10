@@ -1,0 +1,14 @@
+release,first_cycle,last_cycle,access,raw_variable,raw_code,label,cvd_death_if_deceased,source_url,page,verified_online,notes
+2019,2005,2013,public,UCOD_LEADING,001,Diseases of heart,1,https://www.cdc.gov/nchs/data/datalinkage/public-use-linked-mortality-files-data-dictionary.pdf,1,TRUE,Conditional on known deceased status
+2019,2005,2013,public,UCOD_LEADING,002,Malignant neoplasms,0,https://www.cdc.gov/nchs/data/datalinkage/public-use-linked-mortality-files-data-dictionary.pdf,1,TRUE,Conditional on known deceased status
+2019,2005,2013,public,UCOD_LEADING,010,All other causes,0,https://www.cdc.gov/nchs/data/datalinkage/public-use-linked-mortality-files-data-dictionary.pdf,2,TRUE,Conditional on known deceased status
+2019,2005,2013,public,UCOD_LEADING,003,Chronic lower respiratory diseases,0,https://www.cdc.gov/nchs/data/datalinkage/public-use-linked-mortality-files-data-dictionary.pdf,2,TRUE,Conditional on known deceased status
+2019,2005,2013,public,UCOD_LEADING,004,Accidents,0,https://www.cdc.gov/nchs/data/datalinkage/public-use-linked-mortality-files-data-dictionary.pdf,2,TRUE,Conditional on known deceased status
+2019,2005,2013,public,UCOD_LEADING,005,Cerebrovascular diseases,1,https://www.cdc.gov/nchs/data/datalinkage/public-use-linked-mortality-files-data-dictionary.pdf,2,TRUE,Conditional on known deceased status
+2019,2005,2013,public,UCOD_LEADING,006,Alzheimer disease,0,https://www.cdc.gov/nchs/data/datalinkage/public-use-linked-mortality-files-data-dictionary.pdf,2,TRUE,Conditional on known deceased status
+2019,2005,2013,public,UCOD_LEADING,007,Diabetes mellitus,0,https://www.cdc.gov/nchs/data/datalinkage/public-use-linked-mortality-files-data-dictionary.pdf,2,TRUE,Conditional on known deceased status
+2019,2005,2013,public,UCOD_LEADING,008,Influenza and pneumonia,0,https://www.cdc.gov/nchs/data/datalinkage/public-use-linked-mortality-files-data-dictionary.pdf,2,TRUE,Conditional on known deceased status
+2019,2005,2013,public,UCOD_LEADING,009,Kidney diseases,0,https://www.cdc.gov/nchs/data/datalinkage/public-use-linked-mortality-files-data-dictionary.pdf,2,TRUE,Conditional on known deceased status
+2019,2015,2017,public,UCOD_LEADING,001,Diseases of heart,1,https://www.cdc.gov/nchs/data/datalinkage/public-use-linked-mortality-files-data-dictionary.pdf,1,TRUE,Conditional on known deceased status
+2019,2015,2017,public,UCOD_LEADING,002,Malignant neoplasms,0,https://www.cdc.gov/nchs/data/datalinkage/public-use-linked-mortality-files-data-dictionary.pdf,1,TRUE,Conditional on known deceased status
+2019,2015,2017,public,UCOD_LEADING,010,All other causes,,https://www.cdc.gov/nchs/data/datalinkage/public-use-linked-mortality-files-data-dictionary.pdf,2,TRUE,Not usable as non-CVD in late cycles

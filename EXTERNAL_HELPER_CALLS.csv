@@ -1,0 +1,7 @@
+script,line,dependency,bundled,redistribution_permission,action
+analysis/publication_additions/03_main_figure_1_participant_flow.py,15,"SKILL = Path(""external_dependencies/nature_figure_scripts"")",NO,PENDING,Document source/license or require separately authorised local installation
+analysis/publication_additions/03_main_figure_1_participant_flow.py,17,from audit_panel_alignment import require_matplotlib_panel_alignment,NO,PENDING,Document source/license or require separately authorised local installation
+corrections/full14_prediction_resampling_20261022/submission_update/scripts/update_main_figure_2.R,193,"audit_script = Sys.getenv(""AUTHOR_EXTERNAL_0C4681D33A""),",NO,PENDING,Document source/license or require separately authorised local installation
+corrections/full14_prediction_resampling_20261022/submission_update/scripts/update_main_figure_3.py,27,"SKILL_SCRIPTS = Path(""external_dependencies/nature_figure_scripts"")",NO,PENDING,Document source/license or require separately authorised local installation
+corrections/full14_prediction_resampling_20261022/submission_update/scripts/update_main_figure_3.py,29,from audit_panel_alignment import require_matplotlib_panel_alignment  # noqa: E402,NO,PENDING,Document source/license or require separately authorised local installation
+corrections/full14_prediction_resampling_20261022/submission_update/scripts/update_supplementary_figure_04.R,400,"audit_script = Sys.getenv(""AUTHOR_EXTERNAL_0C4681D33A""),",NO,PENDING,Document source/license or require separately authorised local installation

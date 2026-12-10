@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below. This is an author-review release candidate; repository and DOI metadata will be added after publication."
+title: "NHANES–CKM FULL14 analysis code (56-script public subset)"
+type: software
+version: "1.2.4-public-subset-candidate"
+license: MIT
+authors:
+  - family-names: Yin
+    given-names: Xinyi
+    orcid: "https://orcid.org/0009-0009-0601-6373"
+    affiliation: "Department of General Practice, The Second Affiliated Hospital of Nanjing Medical University, Nanjing, Jiangsu, China"
+  - family-names: Guo
+    given-names: Hui
+    affiliation: "Department of Cardiology, Affiliated Hospital of Qinghai University, Xining, Qinghai, China"
+  - family-names: Li
+    given-names: Yuntao
+    orcid: "https://orcid.org/0009-0000-7411-5853"
+    affiliation: "Department of General Practice, The Second Affiliated Hospital of Nanjing Medical University, Nanjing, Jiangsu, China"
+  - family-names: Dai
+    given-names: Xinyu
+    orcid: "https://orcid.org/0000-0002-2125-6959"
+    affiliation: "Department of General Practice, The Second Affiliated Hospital of Nanjing Medical University, Nanjing, Jiangsu, China"
